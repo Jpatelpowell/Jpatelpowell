@@ -3,7 +3,7 @@ A year 12 student interested in software engineering, backend systems, building 
 
 Academics🎓
 Studying: Maths, Further maths, Computer Science, Physics
-Im aiming for and on track for A*A*A*A* + A* EPQ
+Im aiming for and on track for `A*A*A*A*` + A* EPQ
 My EPQ question: "To what extent do near-term empirical constraints limit artificial intelligence from reaching or exceeding human-level cognitive capabilities?"
 
 Skills
